@@ -1,0 +1,17 @@
+# Secrets — never commit
+.env
+
+# Failure screenshots may contain policyholder PII
+screenshots/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# IDE
+.idea/
+
+# Machine-local tooling settings
+.claude/settings.local.json
